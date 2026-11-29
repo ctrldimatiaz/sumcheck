@@ -232,7 +232,25 @@ After a successful execution, select the example you want to run:
 0 - Exit
 ```
 
+Note that for option 2. the \(f\) evaluations array must be provided by binary ascending order of the evaluation. 
+
+Which means for example 3.3: 
+
+"... given by f(0,0,0) = 1, f(0,1,0) = 2, f(1,0,0) = 3,f(1,1,0) = 4, f(0,0,1) = 5, f(0,1,1) = 6, f(1,0,1) = 7, f(1,1,1) = 8". 
+
+The evaluations (8 = 2^3) must be provided by the following order (The algorithm goes from 0 through 7):
+| Evaluation from Binary | Number |
+|---|---|
+| f(0,0,0) | 0 |
+| f(0,0,1) | 1 | 
+| f(0,1,0) | 2 |
+| f(0,1,1) | 3 |
+| f(1,0,0) | 4 |
+| f(1,0,1) | 5 |
+| f(1,1,0) | 6 |
+| f(1,1,1) | 7 |
 ---
+Which is currently accepted as "1,5,2,6,3,7,4,8"
 
 ## Environment Variables
 
